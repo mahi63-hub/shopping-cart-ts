@@ -2,7 +2,7 @@ export type ProductId = string & {readonly __brand: 'productId'};
 export type UserId = string & {readonly __brand: 'userId'};
 
 export interface Product {
-    id: ProductId;
+    id: string;
     name: string;
     price: number;
 }
